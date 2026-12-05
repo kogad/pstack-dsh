@@ -58,4 +58,4 @@ Panel roles (`arena-runners`, `arena-cross-judge-pool`, `architect-runners`, `in
 ## Todo and questions
 
 - `todo_write({ todos: [{ content, status }] })` replaces the whole list. Status is `pending`, `in_progress`, or `completed`. No `id`, `merge`, or `cancelled`.
-- Product or preference questions: `ask_user_question`. Not Cursor `AskQuestion`.
+- Product or preference questions: `ask_user_question`. Not Cursor `ask_user_question`.

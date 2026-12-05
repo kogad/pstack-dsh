@@ -9,7 +9,7 @@
 Open **Settings → Plugins → Add plugin** and enter this in “Package name or address”:
 
 ```text
-github:aa2246740/pstack-dsh#v0.2.6
+github:aa2246740/pstack-dsh#v0.3.0
 ```
 
 桌面端插件管理器负责 Desktop profile 和内置包管理器。本发布已包含编译好的 `lib/`；普通使用不需要 clone 或本地构建。若应用提示刷新或重新打开，请按提示完成。
@@ -19,7 +19,7 @@ The desktop plugin manager owns the Desktop profile and bundled package manager.
 ### Web CLI
 
 ```sh
-dsh plugin --profile web add github:aa2246740/pstack-dsh#v0.2.6
+dsh plugin --profile web add github:aa2246740/pstack-dsh#v0.3.0
 ```
 
 这条官方 CLI 命令只写入 `web` profile，不能修改 Desktop App 的 profile。对于已运行的 Web Host，请重新打开该 Host 一次，再刷新网页。
@@ -38,9 +38,9 @@ Targets official DeepSeek Harness **0.2.2-rc.5** (tag `dsh-v0.2.2-rc.5`, npm `@d
 
 ## 来源 / Credits
 
-23 个玩法（playbooks）和 23 条原则（principles）是 [poteto](https://x.com/poteto) 写的，出自 [official pstack](https://github.com/cursor/plugins/tree/main/pstack)。本仓库是 DeepSeek Harness 移植（[aa2246740/pstack-dsh](https://github.com/aa2246740/pstack-dsh)）。调用层用 [HARNESS.md](./HARNESS.md) 里的 DSH 工具名。玩法和原则不是本仓库写的。
+33 个玩法（playbooks）和 24 条原则（principles）是 [poteto](https://x.com/poteto) 写的，出自 [official pstack](https://github.com/cursor/plugins/tree/main/pstack)。本仓库是 DeepSeek Harness 移植（[aa2246740/pstack-dsh](https://github.com/aa2246740/pstack-dsh)）。调用层用 [HARNESS.md](./HARNESS.md) 里的 DSH 工具名。玩法和原则不是本仓库写的。
 
-The 23 playbooks and 23 principles are [poteto](https://x.com/poteto)'s, from [official pstack](https://github.com/cursor/plugins/tree/main/pstack). This repository is the DeepSeek Harness port ([aa2246740/pstack-dsh](https://github.com/aa2246740/pstack-dsh)). Harness calls use DSH tools named in [HARNESS.md](./HARNESS.md). This port did not author those playbooks or principles.
+The 33 playbooks and 24 principles are [poteto](https://x.com/poteto)'s, from [official pstack](https://github.com/cursor/plugins/tree/main/pstack). This repository is the DeepSeek Harness port ([aa2246740/pstack-dsh](https://github.com/aa2246740/pstack-dsh)). Harness calls use DSH tools named in [HARNESS.md](./HARNESS.md). This port did not author those playbooks or principles.
 
 ## 本地目录 / Local checkout
 
@@ -104,6 +104,12 @@ New here? The [pstack guide](./docs/guide/README.md) walks through a first real 
 其余技能是按需的。`/poteto-mode` 会在步骤需要时自己去调。
 
 The other skills are situational. The mode skill uses them when a step needs them.
+
+## 上游 0.15.51 同步
+
+技能内容同步至 `cursor/plugins` 的 pstack 0.15.51，提交 `aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb`。原有 46 本技能全部更新到 0.15.51，另加入 10 本玩法与 1 条原则，共 57 本（24 条原则、33 个玩法）。DSH 工具名、`pstack_spawn` 角色路由和设置页保持不变。未包含 `make-bot-ui`、`statechart`、`ketchup-video`：前两者依赖 Cursor 运行时或 TLC/Lean，`ketchup-video` 需要视频工具链。
+
+The skill text is synced to official pstack 0.15.51 at commit `aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb`: all 46 existing skills updated, plus 10 playbooks and one principle, 57 total (24 principles, 33 playbooks). DSH tool names, `pstack_spawn` role routing, and the Settings page are unchanged. `make-bot-ui`, `statechart`, and `ketchup-video` are not included.
 
 ## 上游 0.15 同步
 

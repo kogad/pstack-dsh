@@ -1,7 +1,7 @@
 {
   "name": "pstack-dsh",
   "description": "DeepSeek Harness port of official pstack. Playbooks and principles are poteto's; only the harness call layer is rewritten.",
-  "version": "0.2.6",
+  "version": "0.3.0",
   "license": "MIT",
   "type": "module",
   "main": "lib/index.js",
@@ -18,7 +18,9 @@
     "README.md",
     "TEST-PLAN.md",
     "LICENSE",
-    "docs"
+    "docs",
+    "UPGRADE-0.15.md",
+    "UPGRADE-0.15.51.md"
   ],
   "exports": {
     ".": {

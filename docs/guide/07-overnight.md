@@ -70,11 +70,7 @@ The contract above drives one task to one finish condition. Some nights hold mor
 /poteto-mode autopilot these five changes but stack them, don't ship. i'll land the stack in the morning.
 ```
 
-[Orchestrate](../../skills/poteto-mode/playbooks/orchestrate.md) is for a program that outlives any single agent: multi-day, many stacked PRs, fleets of subagents under one standing coordinator chat. The coordinator authors briefs, collects what its subagents finish, keeps the lowest unmerged PR green, and never writes code itself. It's deliberately heavy machinery. If one agent could finish the work in a session, the playbook itself routes you back to the overnight contract above:
-
-```text
-/poteto-mode orchestrate the store migration. own it until every package is converted and merged. i'll check in twice a day.
-```
+Orchestrate was retired from upstream pstack in 0.15.51 and is not in this port. For a program that outlives any single session, use Autopilot plus a DSH goal: `create_goal` for the standing objective and fresh owners per PR. The coordinator still authors briefs, collects what its workers finish, and keeps the lowest unmerged PR green. A goal continues across turns; it is not a timer. Use a scheduled task only when the run needs timed check-ins.
 
 **Pitfall:** a duration is not a finish condition. "work on this for 4 hours" gives the agent nothing to check, and you'll wake up to four hours of motion instead of a result. Give the run a predicate that can pass or fail.
 
